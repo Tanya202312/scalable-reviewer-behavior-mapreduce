@@ -1,0 +1,6 @@
+duckdb==2.0.1
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
