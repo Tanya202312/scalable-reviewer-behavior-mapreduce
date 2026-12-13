@@ -1,0 +1,4 @@
+workers,dataset,records,run,job1_s,job2_s,job3_s,pipeline_s,throughput,job1_shuffle_bytes,job2_shuffle_bytes,job3_shuffle_bytes,total_shuffle_bytes
+2,full_19m,19494932,01,94.024,82.707,35.481,212.212,91865.36,NA,NA,NA,NA
+2,full_19m,19494932,02,88.232,79.831,32.876,200.939,97019.16,NA,NA,NA,NA
+2,full_19m,19494932,03,89.162,83.184,31.086,203.432,95830.21,NA,NA,NA,NA
